@@ -31,15 +31,15 @@ This application is designed for:
 
 This wiki contains the following sections:
 
-- **[Introduction](Introduction.md):** Purpose and modeling approach
-- **[System Requirements](System-Requirements.md):** OS and dependencies
-- **[Installation Guide](Installation.md):** Setup instructions
-- **[Running the App](Running-the-Application.md):** First steps and UI
-- **[Page-by-Page Features](Page-by-Page_Features.md):** Description of each section in the app
-- **[Results and Output Files](Results-Files.md):** How to interpret and access the results
-- **[Case Study](Case-Study.md):** Example with realistic data from Saudi Arabia
-- **[MILP Formulation](MILP-Formulation.md):** Optimization model details
-- **[Bibliography](Bibliography.md):** Reference used in the modeling
+- **[Introduction](Introduction)** 
+- **[System Requirements](System-Requirements)**
+- **[Installation Guide](Installation)**
+- **[Running the App](Running-the-Application)**
+- **[Page-by-Page Features](Page-by-Page_Features.md)**
+- **[Results and Output Files](Results-Files.md)** 
+- **[Case Study](Case-Study.md)** 
+- **[MILP Formulation](MILP-Formulation.md)** 
+- **[Bibliography](Bibliography.md)**
 
 ---
 
