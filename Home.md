@@ -1,7 +1,6 @@
 <div align="center">
 
-<img src="https://github.com/HolkanVS/e-Hydrogen-Cost-Optimizer-v0.3/blob/main/images/hydrogen_optimizer_logo_v1.png" alt="e-Hydrogen Cost Optimizat Logo" width="250"/>
-<h1>e-Hydrogen Cost Optimizer</h1>
+<img src="wiki_images/hydrogen_optimizer_logo_v1.png" alt="e-Hydrogen Cost Optimizat Logo" width="250"/>
 </div>
 
 Welcome to the e-Hydrogen-Cost-Optimizer-v0.3 wiki!
@@ -35,7 +34,7 @@ This wiki contains the following sections:
 - **[System Requirements](System-Requirements.md):** OS and dependencies
 - **[Installation Guide](Installation.md):** Setup instructions
 - **[Running the App](Running-the-Application.md):** First steps and UI
-- **[Page-by-Page Features]:** Description of each section in the app
+- **[Page-by-Page Features](Page-by-Page_Features.md):** Description of each section in the app
 - **[Results and Output Files](Results-Files.md):** How to interpret and access the results
 - **[Case Study](Case-Study.md):** Example with realistic data from Saudi Arabia
 - **[MILP Formulation](MILP-Formulation.md):** Optimization model details
