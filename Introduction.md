@@ -1,5 +1,3 @@
-# Introduction
-
 The global transition toward sustainable energy demands innovative solutions to optimize renewable systems and maximize efficiency. The e-Hydrogen Cost Optimizer application addresses the complex challenges of managing integrated energy systems that produce hydrogen via water electrolysis powered by renewable sources, specifically solar and wind power.
 Leveraging cutting-edge mathematical modeling, this tool provides a robust framework for renewable energy planning. It focuses on optimizing the integration of: i) solar photovoltaics (PV), ii) wind turbines, iii) battery storage, iv) hydrogen storage, and v) electrolyzers.
 

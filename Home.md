@@ -1,9 +1,10 @@
 <div align="center">
 
-<img src="wiki_images/hydrogen_optimizer_logo_v1.png" alt="e-Hydrogen Cost Optimizat Logo" width="250"/>
+<img src="wiki_images\header_github-01.jpg" alt="e-Hydrogen Cost Optimizat Logo"/>
 </div>
 
-Welcome to the e-Hydrogen-Cost-Optimizer-v0.3 wiki!
+
+# Welcome to the e-Hydrogen-Cost-Optimizer-v0.3 wiki!
 
 ## What is the e-Hydrogen Cost Optimizer?
 
