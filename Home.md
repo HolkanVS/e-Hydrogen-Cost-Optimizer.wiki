@@ -8,20 +8,18 @@
 
 ## What is the e-Hydrogen Cost Optimizer?
 
-The **e-Hydrogen Cost Optimizer** is an advanced decision-support tool developed to facilitate the planning and design of hydrogen production systems powered by renewable energy sources. It uses Mixed-Integer Linear Programming (MILP) to optimize the sizing and operation of:
-
+The **e-Hydrogen Cost Optimizer** is an advanced decision-support tool developed to facilitate the planning and design of electrolityc hydrogen (e-hydrogen) production systems powered by renewable energy sources. It uses **Mixed-Integer Linear Programming (MILP)** to minimize the **Levelized Cost of Hydrogen (LCOH)** and optimize the sizing and operation of:
 - Solar photovoltaics (PV)
 - Wind turbines
 - Battery storage
 - Hydrogen storage
 - Electrolyzers
 
-The application enables users to minimize total system costs while ensuring reliable e-hydrogen supply. It also includes a **Life Cycle Assessment (LCA)** module to evaluate environmental impacts, such as greenhouse gas emissions.
+The application enables users to minimize total system costs while ensuring reliable e-hydrogen supply. It also includes a **Life Cycle Assessment (LCA)** module to evaluate environmental impacts of the proposed optimized system, such as greenhouse gas emissions.
 
 ## Who Should Use This Tool?
 
 This application is designed for:
-
 - Energy system engineers
 - Researchers in hydrogen and renewable energy
 - Policy analysts
@@ -31,17 +29,15 @@ This application is designed for:
 
 This wiki contains the following sections:
 
-- **[Introduction](Introduction)** 
-- **[System Requirements](System-Requirements)**
-- **[Installation Guide](Installation)**
-- **[Running the App](Running-the-Application)**
-- **[Page-by-Page Features](Page-by-Page_Features.md)**
-- **[Results and Output Files](Results-Files.md)** 
-- **[Case Study](Case-Study.md)** 
-- **[MILP Formulation](MILP-Formulation.md)** 
-- **[Bibliography](Bibliography.md)**
+- **[Installation](Installation)**
+- **[App Framework](App_Framework)**
+- **[Page-by-Page Features](Page-by-Page_Features)**
+- **[Results and Output Files](Results_Files)** 
+- **[Case Study](Case_Study)** 
+- **[MILP Formulation](MILP_Formulation)** 
+- **[Bibliography](Bibliography)**
 
 ---
 
-> Start by reading the [Introduction](Introduction.md) to understand the tool’s objectives and structure.
+> Start by reading the [Installation Guide](Installation) to understand the tool’s objectives and structure.
 
