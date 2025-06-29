@@ -13,7 +13,7 @@ This section demonstrates how to use the **e-Hydrogen Cost Optimizer** with real
 |     Electrolyzer Parameters    |     “PEM Low Cost High Efficiency-2020”    |          |
 |     Hydrogen   Storage    |     “Aboveground   tanks-35bar”    |          |
 
-When running the **e-Hydrogen Cost Optimizer** with these input values, the optimizer shows a value of **2.89 \$/kg H₂** for a scenario that guarantees a **daily demand**, and **2.67 \$/kg H₂** for a scenario that guarantees a **yearly demand**.
+When running the **e-Hydrogen Cost Optimizer** with these input values, the daily-demand scenario yields a cost of **2.89 \$/kg H₂**. Under a yearly-demand scenario, that cost drops to **2.67 \$/kg H₂**.
 
 If the user wants to understand more about the different results given for the same scenario, the **results table** can provide some useful insights.
 <div align="center">
@@ -29,6 +29,6 @@ If the user wants to understand more about the different results given for the s
   </table>
 </div>
 
-When the **e-Hydrogen Cost Optimizer** optimizes to guarantee a daily demand, it takes into account the worst day in terms of electricity production by solar PV and wind turbines. Therefore, the whole system usually is oversized to compensate for this minimal electricity input (i.e., hydrogen storage). On the other hand, when it optimizes to guarantee a yearly demand, the system can produce the hydrogen whenever it has available ‘good’ electricity production from solar PV and wind turbines. This variation can be seen in the Renewables Analysis tab. 
+When the **e-Hydrogen Cost Optimizer** optimizes to guarantee a daily demand, it considers the worst day in terms of electricity production by solar PV and wind turbines. Therefore, the whole system usually is oversized to compensate for this minimal electricity input (i.e., hydrogen storage). On the other hand, when it optimizes to guarantee a yearly demand, the system can produce hydrogen whenever it has available ‘good’ electricity production from solar PV and wind turbines. This variation can be seen in the Renewables Analysis tab. 
 
 > Continue by reading the [MILP Formulation](MILP-Formulation) section to understand how the optimization works in detail.
