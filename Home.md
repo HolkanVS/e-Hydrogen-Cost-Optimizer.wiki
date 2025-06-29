@@ -31,10 +31,10 @@ This wiki contains the following sections:
 
 - **[Installation](Installation)**
 - **[App Framework](App-Framework)**
-- **[Page-by-Page Features](Page-by-Page-Features)**
-- **[Results and Output Files](Results_Files)** 
-- **[Case Study](Case_Study)** 
-- **[MILP Formulation](MILP_Formulation)** 
+- **[Page-by-Page Features](Page‐by‐Page-Features)**
+- **[Results and Output Files](Results-Files)** 
+- **[Case Study](Case-Study)** 
+- **[MILP Formulation](MILP-Formulation)** 
 - **[Bibliography](Bibliography)**
 
 ---
