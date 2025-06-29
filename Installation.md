@@ -1,7 +1,7 @@
-Follow these steps to install and run the **e-Hydrogen Cost Optimizer** on a Windows system:
+Follow these steps to install and run the **e-Hydrogen Cost Optimizer** on a your system:
 
 ### System Requirements
-- Operating System: **Windows 10 or higher**
+- Operating System: <img src="wiki_images\windows.png" alt="Windows logo" width="20"/> **Windows 10  or higher** 
 - Internet connection (required for downloading weather data)
 - No Python installation required — the app runs as a standalone executable (`.exe`) alongside with an `_internal` folder that contains all the resources required.
 
@@ -24,9 +24,12 @@ Follow these steps to install and run the **e-Hydrogen Cost Optimizer** on a Win
 
 3. **Run the Application**
    - Open the extracted folder and double-click the file:
-     ```
-     e_Hydrogen_Cost_Optimizer_v_0_3_1.exe
-     ```
+     `e_Hydrogen_Cost_Optimizer_v_0_3_1.exe`
+
+<div align="center">
+
+<img src="wiki_images\GIF1_3.gif" alt="e-Hydrogen Cost Optimizat Installation Gif"/>
+</div>
 
    - **⚠ Important:** Do **not** move the `.exe` file out of its folder. If you need to relocate the application, move the entire folder to a new location.
    - You may optionally create a shortcut to the `.exe` file on your desktop.
