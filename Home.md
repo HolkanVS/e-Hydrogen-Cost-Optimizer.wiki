@@ -30,8 +30,8 @@ This application is designed for:
 This wiki contains the following sections:
 
 - **[Installation](Installation)**
-- **[App Framework](App_Framework)**
-- **[Page-by-Page Features](Page-by-Page_Features)**
+- **[App Framework](App-Framework)**
+- **[Page-by-Page Features](Page-by-Page-Features)**
 - **[Results and Output Files](Results_Files)** 
 - **[Case Study](Case_Study)** 
 - **[MILP Formulation](MILP_Formulation)** 
@@ -39,5 +39,4 @@ This wiki contains the following sections:
 
 ---
 
-> Start by reading the [Installation Guide](Installation) to understand the tool’s objectives and structure.
-
+> Start by reading the [Installation](Installation) guide to understand how to get running the e-Hydrogen Cost Optimizer.
