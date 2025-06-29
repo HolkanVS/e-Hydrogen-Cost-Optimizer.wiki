@@ -25,13 +25,13 @@ This represents the core optimization process, powered by:
 
 In this step, the application determines the most cost-effective configuration and operation of energy system components (PV, wind, batteries, electrolyzers, hydrogen storage) to meet the user's hydrogen demand objectives.
 
-### 3. Environmental Assessment and Results
+### 3. Life Cycle Assessment
 
 This stage includes both environmental impact analysis:
 
 - **[Brightway](https://docs.brightway.dev/en/latest/)** and the **[ecoinvent](https://ecoinvent.org/)** database are used to perform a life cycle assessment (LCA) of the optimized system, calculating environmental indicators such as Global Warming Potential.
 
-### 4. Visualization and Interpretation
+### 4. Results Visualization and Interpretation
 
 While presenting results, the application offers a set of interactive visualization tools designed to help users intuitively explore and interpret both the optimization outcomes and the environmental impact assessments. These include:
 

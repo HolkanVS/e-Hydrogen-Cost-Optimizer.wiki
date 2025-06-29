@@ -31,7 +31,7 @@ Follow these steps to install and run the **e-Hydrogen Cost Optimizer** on a you
 <img src="wiki_images\GIF1_3.gif" alt="e-Hydrogen Cost Optimizat Installation Gif"/>
 </div>
 
-   - **⚠ Important:** Do **not** move the `.exe` file out of its folder. If you need to relocate the application, move the entire folder to a new location.
+   - **⚠ Important:** Do **not** move the `.exe` file out of its folder. If you need to relocate the executable, move the entire folder to a new location.
    - You may optionally create a shortcut to the `.exe` file on your desktop.
 
 4. **Uninstallation**
