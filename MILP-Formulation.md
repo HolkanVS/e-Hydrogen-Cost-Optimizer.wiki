@@ -44,14 +44,15 @@ EY^{cost} = s^{EY}_{i}EY^{Cap}(\sum_{\substack{j = 0}}^ {\frac{n}{n^{EY}}}(\frac
 ```
 ```math
 \begin{equation}
-HS^{cost} = HS^{Cap}(c^{HS} + \sum_{\substack{t = 0}}^n\frac{o^{HS}}{(1+r)^t})
+BS^{cost} = \sum_{\substack{j = 0}}^ {\frac{n}{n^{BS}}}(BS^{PCap}\frac{c^{BS_{power}}}{(1+r)^{j \cdot n^{BS}}}+BS^{ECap}\frac{c^{BS_{energy}}}{(1+r)^{j \cdot n^{BS}}}+) + BS^{PCap} \sum_{\substack{t = 0}}^n\frac{o^{BS_{power}}}{(1+r)^t})
 \end{equation}
 ```
 ```math
 \begin{equation}
-BS^{cost} = BS^{Cap}(\sum_{\substack{j = 0}}^ {\frac{n}{n^{BS}}}(\frac{c^{BS}}{(1+r)^{j \cdot n^{BS}}}) + \sum_{\substack{t = 0}}^n\frac{o^{BS}}{(1+r)^t})
+HS^{cost} = HS^{Cap}(c^{HS} + \sum_{\substack{t = 0}}^n\frac{o^{HS}}{(1+r)^t})
 \end{equation}
 ```
+
 
 # Constraints
 General constraints for the whole system:
@@ -62,7 +63,7 @@ General constraints for the whole system:
 ```
 ```math
 \begin{equation}
-    E^{Demand}_t  = e^{EY} EY^{Gen}_{i,t} + \frac{BS^{Store}_t}{\theta^{BSstore}}, \quad \quad \forall t \in T
+    E^{Demand}_t  = e^{EY} EY^{Gen}_{t} + \frac{BS^{Store}_t}{\theta^{BSstore}}, \quad \quad \forall t \in T
 \end{equation}
 ```
 ```math
@@ -81,6 +82,12 @@ Constraints for the electrolyzer operation:
     EY^{Gen}_t\leq \frac{s^{EY}}{e^{EY}}EY^{Cap}, \quad \quad \forall t \in T
 \end{equation}
 ```
+```math
+\begin{equation}
+    e^{EY} EY^{Gen}_{t} \geq BS^{Deploy}, \quad \quad \forall t \in T
+\end{equation}
+```
+
 Constraints for battery operation:
 ```math
 \begin{equation}
@@ -158,47 +165,93 @@ Constraints fro hydrogen storage operation:
     HS^{Cap}\leq maxHS^{PCap}, \quad \quad \forall t \in T
 \end{equation}
 ```
-
 ## Sets
-
-- **T**: Set of timesteps *t* that the model will optimize for (hourly)
+$T$ : Set of timesteps $t$ that the model will optimize for (hourly).
 
 ## Parameters
+$\theta^{W}_{t}$ : Wind energy source capacity factor at the timestep $t$.
+ 
+$\theta^{S}_{t}$ : Solar energy source capacity factor at timestep $t$.
 
-- **d**: Demand for end fuel (hydrogen in this case) in total simulation period (yearly demand).
-- **θᵗʷ**: Capacity factor of wind energy source at timestep *t*.
-- **θᵗˢ**: Capacity factor of solar energy source at timestep *t*.
-- **θᴴˢˢᵗᵒʳᵉ**: Efficiency of storing hydrogen.
-- **θᴮˢˢᵗᵒʳᵉ**: Efficiency of storing energy in battery.
-- **θᴴˢᵈᵉᵖˡᵒʸ**: Efficiency of deploying hydrogen from storage.
-- **θᴮˢᵈᵉᵖˡᵒʸ**: Efficiency of deploying energy from battery.
-- **cʷ**, **cˢ**, **cᴱʸ**: CAPEX costs for wind, solar, and electrolyzer.
-- **cᴴˢ**, **cᴮˢ**: CAPEX costs for hydrogen and battery storage.
-- **oʷ**, **oˢ**, **oᴱʸ**: Fixed OPEX costs for wind, solar, and electrolyzer.
-- **oᴴˢ**, **oᴮˢ**: Fixed OPEX costs for hydrogen and battery storage.
-- **oᴱʸ**: Variable OPEX cost for electrolyzer.
-- **eᴱʸ**: Energy usage per unit (MWh) output of H₂ in electrolyzer (kg).
-- **sᴱʸ**: Stack size capacity for electrolyzer (MW).
-- **n**: Plant lifetime (years), often 20–30 years.
-- **nᴿᴱ**: Renewable technology lifetime (years).
-- **nᴱʸ**: Electrolyzer lifetime (years).
-- **nᴮˢ**: Battery lifetime (years).
-- **r**: Discount rate on an annual basis.
-- **uᴮˢ**: Upper bound of battery energy level (0–1).
-- **mᴮˢ**: Lower bound of battery energy level (0–1).
-- **BSᴰᵘʳᵃᵗⁱᵒⁿ**: Maximum discharge time for battery (hours).
-- **maxBSᴾᶜᵃᵖ**: Maximum battery power capacity to build (MW).
-- **maxHSᶜᵃᵖ**: Maximum hydrogen storage capacity to build (kg).
+$\theta^{HSstore}$ : Efficiency of storing hydrogen.
+
+$\theta^{BSstore}$ : Efficiency of storing energy in battery.
+
+$\theta^{HSdeploy}$ : Efficiency of deploying hydrogen from storage.
+
+$\theta^{BSdeploy}$ : Efficiency of deploying energy from battery.
+
+$BS^{Duration}$ : Maximum discharge time for battery (hours).
+
+$c^{BS_{power}}$ : CAPEX for battery storage power capacity (\$/kW).
+
+$c^{BS_{energy}}$ : CAPEX for battery storage energy capacity (\$/kWh).
+
+$c^{EY}$ : CAPEX for electrolyzer capacity (\$/ kW).
+
+$c^{HS}$ : CAPEX for hydrogen storage (\$/kg).
+
+$c^S$ : CAPEX for solar PV power capacity (\$/ kW).
+ 
+$c^W$ : CAPEX for wind turbines power capacity (\$/ kW).
+
+$d$ : Demand for hydrogen in total simulation period (kg H $_2$ /year).
+
+$e^{EY}$: Energy efficiency of electrolyzer (kWh/kg H $_2$ ).
+
+$m^{BS}$: Lower limit (minimum) of battery energy level (0-1).
+
+$maxBS^{PCap}$: Maximum battery power capacity (MW).
+
+$maxHS^{Cap}$: Maximum hydrogen storage capacity (kg).
+
+$n$: System lifetime (years).
+
+$n^{RE}$: Renewable technology lifetime (years).
+
+$n^{EY}$: Electrolyzer lifetime (years).
+
+$n^{BS}$: Battery lifetime (years).
+
+$o^{BS_{power}}$ : OPEX for battery storage power capacity (\$/ kW year). 
+
+$o^{EY}$ : OPEX for electrolyzer capacity (\$/ kW year).
+
+$o^{HS}$ : OPEX for hydrogen storage (\$/ kg year).
+
+$o^S$ : OPEX for solar PV power capacity (\$/ kW year). 
+
+$o^W$ : OPEX for wind turbines power capacity (\$/ kW year).
+
+$r$: Discount rate on an annual basis (0-1).
+
+$s^{EY}$: Stack size capacity for electrolyzer (kW).
+
+$u^{BS}$: Upper limit of battery energy level (0-1).
 
 ## Decision Variables
+$BS^{ECap}$ : Total battery energy capacity to build (kWh).
 
-- **Wᶜᵃᵖ**, **Sᶜᵃᵖ**: Total nameplate wind and solar capacity to build (MW).
-- **EYᶜᵃᵖ**: Total number of model stacks to build (integer).
-- **BSᶜᵃᵖ**: Total battery power capacity to build (MW).
-- **BSᴱᶜᵃᵖ**: Total battery energy capacity to build (MWh).
-- **BSᴾᶜᵃᵖ**: Total battery power capacity to build (MW).
-- **HSᶜᵃᵖ**: Total hydrogen storage capacity to build (kg).
-- **EYᴳᵉⁿₜ**: Amount of H₂ produced from stacks of electrolyzer at timestep *t*.
-- **HSˢᵗᵒʳᵉₜ**, **BSˢᵗᵒʳᵉₜ**: Amount of hydrogen and energy stored at timestep *t*.
-- **HSᴬᵛᵃⁱˡₜ**, **BSᴬᵛᵃⁱˡₜ**: Amount of hydrogen and energy available in storage at timestep *t*.
-- **HSᴰᵉᵖˡₜ**, **BSᴰᵉᵖˡₜ**: Amount of hydrogen and energy deployed at timestep *t*.
+$BS^{PCap}$ : Total battery power capacity to build (kW).
+
+$BS^{Store}_t$ : Amount of energy stored in battery at timestep $t$ (kWh).
+ 
+$BS^{Avail}_t$: Amount of energy available in battery at timestep $t$ (kWh).
+
+$BS^{Deploy}_t$: Amount of energy deployed from battery at timestep $t$ (kWh).
+
+$EY^{Gen}_{t}$ : Amount of H$_2$ produced from stacks of electrolyzer at timestep $t$ (kg).
+
+$EY^{Cap}$ : Total number of model stacks to build (integer).
+
+$HS^{Cap}$ : Total hydrogen storage capacity to build (kg).
+
+$HS^{Store}_t$ : Amount of hydrogen stored at timestep $t$ (kg).
+
+$HS^{Avail}_t$ : Amount of hydrogen available in storage at timestep $t$ (kg).
+ 
+$HS^{Deploy}_t$ : Amount of hydrogen deployed from storage at timestep $t$ (kg).
+
+$S^{Cap}$ : Total nameplate solar PV capacity to build (kW).
+
+$W^{Cap}$ : Total nameplate wind turbine capacity to build (kW).
