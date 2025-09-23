@@ -18,7 +18,7 @@ After entering the values of latitude and longitude, the user must click “Subm
 In the System Parameters frame, the user shall provide all the detailed information about the system that e-hydrogen production supply chain must follow.  
 
 <div align="center">
-<img src="wiki_images\FlowDiagram-01.png" width="700" alt="System Scope"/> 
+<img src="wiki_images\FlowDiagram-01_large.png" width="700" alt="System Scope"/> 
 <p><em>System scope of e-hydrogen production</em></p>
 </div>
 
