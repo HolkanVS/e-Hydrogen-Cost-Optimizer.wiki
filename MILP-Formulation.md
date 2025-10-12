@@ -134,7 +134,7 @@ Constraints for battery operation:
     \frac{BS^{Deploy}_{t}}{\theta^{BSdeploy}}\leq BS^{Avail}, \quad \quad \forall t \in T
 \end{equation}
 ```
-Constraints fro hydrogen storage operation:
+Constraints for hydrogen storage operation:
 ```math
 \begin{equation}
     HS^{Avail}_t = HS^{Avail}_{t-1} + HS^{Store}_{t-1} - \frac{HS^{Deploy}_{t-1}}{\theta^{HSdeploy}}, \quad \quad \forall t \in T
