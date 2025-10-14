@@ -4,7 +4,7 @@
 </div>
 
 
-# Welcome to the e-Hydrogen-Cost-Optimizer-v0.3 wiki!
+# Welcome to the e-Hydrogen Cost Optimizer wiki!
 
 ## What is the e-Hydrogen Cost Optimizer?
 
