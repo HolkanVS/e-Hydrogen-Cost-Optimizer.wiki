@@ -38,7 +38,7 @@ The *Hydrogen Production* page lets the user provide the settings related to the
 # LCOH Optimization Page
 In the *LCOH Optimization* page, there are two main frames: the optimizer and results frame.  
 
-In the optimizer frame, the user can set whether to guarantee a daily or yearly demand; both values are based on the hydrogen demand input set in the *Home* page.  
+In the optimizer frame, the user can set whether to guarantee an hourly, daily or yearly demand; these demand values are based on the hydrogen demand input set in the *Home* page.  
 
 After the user has decided which kind of optimization should be run, the button “Optimize!” should be clicked.  
 
