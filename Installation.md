@@ -10,7 +10,7 @@ Follow these steps to install and run the **e-Hydrogen Cost Optimizer** on a you
 1. **Download the Application**
    - Get the latest version from the official source:
     
-   <a href="https://kaust-my.sharepoint.com/:u:/g/personal/vazqueh_kaust_edu_sa/EcV8zr_Tum1MrNZYRoj2_K8Bh4IKeMUboWhOfY0hlEhFdA?e=ODEOMl" target="_blank" rel="noopener noreferrer">Download e_Hydrogen_Cost_Optimizer_v_0_3_1.zip</a>
+   <a href="https://kaust-my.sharepoint.com/:u:/g/personal/vazqueh_kaust_edu_sa/EcV8zr_Tum1MrNZYRoj2_K8Bh4IKeMUboWhOfY0hlEhFdA?e=ODEOMl" target="_blank">Download e_Hydrogen_Cost_Optimizer_v_0_3_1.zip</a>
 
 
 <div align="center">
