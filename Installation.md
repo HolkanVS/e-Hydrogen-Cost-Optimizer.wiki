@@ -11,7 +11,7 @@ Follow these steps to install and run the **e-Hydrogen Cost Optimizer** on a you
 ### Installation Steps
 
 1. **Download the Application**
-   - Get the latest version from the website ([e-h2.org](https://e-h2.org)) or download it [here](https://github.com/HolkanVS/e-Hydrogen-Cost-Optimizer/raw/refs/heads/main/docs/downloads/e_Hydrogen_Cost_Optimizer_v_1_0_0.zip?download=).
+   - Get the latest version from the website ([e-h2.org](https://e-h2.org)) or download it [here](https://github.com/HolkanVS/e-Hydrogen-Cost-Optimizer/raw/refs/heads/main/docs/downloads/e-Hydrogen%20Cost%20Optimizer%20v1.0.0.zip?download=).
 
 
 2. **Extract the Archive**
