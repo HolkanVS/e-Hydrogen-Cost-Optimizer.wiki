@@ -16,7 +16,7 @@ Follow these steps to install and run the **e-Hydrogen Cost Optimizer** on a you
 
 2. **Extract the Archive**
    - Right-click on the downloaded `.zip` file and select **“Extract All...”**
-   - This will create a folder named `e_Hydrogen_Cost_Optimizer_v_1_0_0`
+   - This will create a folder named `e-Hydrogen Cost Optimizer v.1.0.0`
 
 3. **Run the Application**
    - Open the extracted folder and double-click the file:
