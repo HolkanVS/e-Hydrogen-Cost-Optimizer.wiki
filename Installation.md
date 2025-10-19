@@ -31,7 +31,7 @@ Follow these steps to install and run the **e-Hydrogen Cost Optimizer** on a you
    - You may optionally create a shortcut to the `.exe` file on your desktop.
 
 4. **Uninstallation**
-   - To uninstall the application, simply delete the folder `e_Hydrogen_Cost_Optimizer_v_0_3_2`.
+   - To uninstall the application, simply delete the folder `e-Hydrogen Cost Optimizer v.1.0.0`.
 
 ---
 > Continue reading the [App Framework](App-Framework) to understand the tool’s structure.
