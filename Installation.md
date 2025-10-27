@@ -1,4 +1,4 @@
-Follow these steps to install and run the **e-Hydrogen Cost Optimizer** on a your system:
+Follow these steps to install and run the **e-Hydrogen Cost Optimizer** on your system:
 
 ### System Requirements
 | Component | Minimum |
